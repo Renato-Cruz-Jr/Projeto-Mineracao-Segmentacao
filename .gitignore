@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Representações de ambientes virtuais
+venv/
+env/
+ENV/
+.env
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs e Editores
+.vscode/
+.idea/
+
+# Arquivos gerados pelo SO
+.DS_Store
+Thumbs.db
